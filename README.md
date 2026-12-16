@@ -34,22 +34,22 @@ Total: **1,049** lines of code across **15** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 77 · **Forks**: 17 · **Open issues**: 23 · **Contributors**: 6
+- **Stars**: 77 · **Forks**: 17 · **Open issues**: 24 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 10 · **Merged PRs**: 29 · **Open PRs**: 5 · **Closed issues**: 14 · **Open issues**: 9 · **Commits**: 52
+- **Releases**: 10 · **Merged PRs**: 29 · **Open PRs**: 5 · **Closed issues**: 14 · **Open issues**: 10 · **Commits**: 52
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-16 | 0 | 1 | 0 | 0 | 0 | 1 |
-| 90d | 2026-09-16 | 0 | 1 | 1 | 0 | 0 | 2 |
-| last180d | 2026-06-18 | 1 | 2 | 1 | 0 | 0 | 3 |
-| 360d | 2025-12-20 | 1 | 2 | 1 | 0 | 1 | 3 |
-| last720d | 2024-12-25 | 4 | 8 | 1 | 1 | 2 | 9 |
+| 30d | 2026-11-16 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-17 | 0 | 1 | 0 | 0 | 1 | 1 |
+| 90d | 2026-09-17 | 0 | 1 | 1 | 0 | 1 | 2 |
+| last180d | 2026-06-19 | 1 | 2 | 1 | 0 | 1 | 3 |
+| 360d | 2025-12-21 | 1 | 2 | 1 | 0 | 2 | 3 |
+| last720d | 2024-12-26 | 4 | 8 | 1 | 1 | 3 | 9 |
 
 ## Improve this data
 
@@ -60,4 +60,4 @@ Install metadata for zigpy-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:33:28Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:12:39Z._
